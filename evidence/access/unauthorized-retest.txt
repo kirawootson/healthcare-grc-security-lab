@@ -1,0 +1,1 @@
+cat: /srv/clinic-records/mock-patient-001.txt: Permission denied

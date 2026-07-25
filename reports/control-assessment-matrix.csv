@@ -1,0 +1,9 @@
+Control ID,Control,Framework Mapping,Evidence,Assessment,Status
+AC-01,ePHI least-privilege access,HIPAA 164.312(a)(1),ephi-permissions-remediated.txt,Permissions restricted to authorized clinical group,Effective
+NET-01,Host firewall,HIPAA 164.312(e)(1),firewall evidence,Inbound network access restricted,Effective
+RA-01,Hardened SSH remote access,NIST AC-17,ssh-remediated.txt and ssh-forwarding-remediated.txt,Key authentication and forwarding restrictions confirmed,Effective
+AU-01,ePHI audit logging,HIPAA 164.312(b),ephi-access-event.txt,Record activity detected and attributed to kiraadmin,Effective
+PM-01,Automatic security updates,NIST SI-2,patch-management.txt,Automatic updates enabled and active,Effective
+SI-01,File integrity monitoring,HIPAA 164.312(c)(1),file-integrity-detection.txt,AIDE detected unauthorized test change,Effective
+SI-02,Brute-force protection,NIST AC-7,ssh-brute-force-protection.txt,Fail2ban SSH jail enabled and active,Effective
+SI-03,Malware protection,NIST SI-3,malware-scan-validation.txt,ClamAV scanning and signature updates implemented,Effective

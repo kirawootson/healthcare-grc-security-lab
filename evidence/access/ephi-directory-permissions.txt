@@ -1,0 +1,4 @@
+drwxrwxrwx 2 root root 4096 Jul 25 16:00 /srv/clinic-records
+total 8
+-rwxrwxrwx 1 root root 50 Jul 25 16:00 mock-patient-001.txt
+-rwxrwxrwx 1 root root 50 Jul 25 16:00 mock-patient-002.txt

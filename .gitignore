@@ -1,0 +1,20 @@
+# Raw scanner output and large logs
+evidence/vulnerability/*.log
+evidence/vulnerability/*.dat
+evidence/file-integrity-detection.txt
+evidence/lynis-assessment-findings.txt
+
+# Local network and account details
+evidence/network/ip-addresses.txt
+evidence/network/routing-table.txt
+evidence/access/last-login-review.txt
+evidence/access/local-accounts.txt
+evidence/access/sudo-members.txt
+
+# Raw audit events
+evidence/access/ephi-access-event.txt
+
+# Editor and operating-system files
+.DS_Store
+*.swp
+evidence/vulnerability/lynis-baseline-output.txt

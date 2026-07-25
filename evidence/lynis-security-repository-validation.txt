@@ -1,0 +1,8 @@
+=== Ubuntu Security Repository Validation ===
+Finding: PKGS-7388
+Repository suite: noble-security
+Repository host: ports.ubuntu.com
+Architecture: ARM64
+Assessment: FALSE POSITIVE
+Risk status: No security repository gap identified
+Rationale: Ubuntu security repositories are configured and active; Lynis 3.0.9 did not recognize the current DEB822 repository format.

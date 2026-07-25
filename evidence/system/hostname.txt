@@ -1,0 +1,14 @@
+ Static hostname: pca-clinic-srv01
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: b0b6605b1bfc4d1994a15ceda6ed1018
+         Boot ID: eb7bcf648639433891e45c22771e1828
+  Virtualization: apple
+Operating System: Ubuntu 24.04.4 LTS
+          Kernel: Linux 6.8.0-136-generic
+    Architecture: arm64
+ Hardware Vendor: Apple Inc.
+  Hardware Model: Apple Virtualization Generic Platform
+Firmware Version: 2103.100.6.0.0
+   Firmware Date: Mon 2026-06-01
+    Firmware Age: 1month 3w 3d

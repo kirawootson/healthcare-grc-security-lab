@@ -1,0 +1,5 @@
+maxsessions 10
+clientalivecountmax 3
+x11forwarding yes
+allowtcpforwarding yes
+allowagentforwarding yes

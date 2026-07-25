@@ -1,0 +1,8 @@
+ 500 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse arm64 Packages
+     release v=24.04,o=Ubuntu,a=noble-security,n=noble,l=Ubuntu,c=multiverse,b=arm64
+ 500 http://ports.ubuntu.com/ubuntu-ports noble-security/universe arm64 Packages
+     release v=24.04,o=Ubuntu,a=noble-security,n=noble,l=Ubuntu,c=universe,b=arm64
+ 500 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted arm64 Packages
+     release v=24.04,o=Ubuntu,a=noble-security,n=noble,l=Ubuntu,c=restricted,b=arm64
+ 500 http://ports.ubuntu.com/ubuntu-ports noble-security/main arm64 Packages
+     release v=24.04,o=Ubuntu,a=noble-security,n=noble,l=Ubuntu,c=main,b=arm64

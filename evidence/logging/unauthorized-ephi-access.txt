@@ -1,0 +1,20 @@
+----
+type=PROCTITLE msg=audit(07/25/2026 16:04:07.111:544) : proctitle=auditctl -w /srv/clinic-records -p rwxa -k ephi_access 
+type=SYSCALL msg=audit(07/25/2026 16:04:07.111:544) : arch=aarch64 syscall=sendto success=yes exit=1088 a0=0x4 a1=0xffffc9f87f90 a2=0x440 a3=0x0 items=0 ppid=94384 pid=94385 auid=kiraadmin uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts1 ses=4 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null) 
+type=CONFIG_CHANGE msg=audit(07/25/2026 16:04:07.111:544) : auid=kiraadmin ses=4 subj=unconfined op=add_rule key=ephi_access list=exit res=yes 
+----
+type=PROCTITLE msg=audit(07/25/2026 16:04:32.317:557) : proctitle=cat /srv/clinic-records/mock-patient-001.txt 
+type=PATH msg=audit(07/25/2026 16:04:32.317:557) : item=0 name=/srv/clinic-records/mock-patient-001.txt inode=918410 dev=fc:00 mode=file,777 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(07/25/2026 16:04:32.317:557) : cwd=/home/kiraadmin 
+type=SYSCALL msg=audit(07/25/2026 16:04:32.317:557) : arch=aarch64 syscall=openat success=yes exit=3 a0=AT_FDCWD a1=0xffffdf63e762 a2=O_RDONLY a3=0x0 items=1 ppid=94394 pid=94395 auid=kiraadmin uid=clinictemp gid=clinictemp euid=clinictemp suid=clinictemp fsuid=clinictemp egid=clinictemp sgid=clinictemp fsgid=clinictemp tty=pts1 ses=4 comm=cat exe=/usr/bin/cat subj=unconfined key=ephi_access 
+----
+type=PROCTITLE msg=audit(07/25/2026 16:04:47.472:564) : proctitle=sh -c echo "Unauthorized test modification" >> /srv/clinic-records/mock-patient-001.txt 
+type=PATH msg=audit(07/25/2026 16:04:47.472:564) : item=1 name=/srv/clinic-records/mock-patient-001.txt inode=918410 dev=fc:00 mode=file,777 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(07/25/2026 16:04:47.472:564) : item=0 name=/srv/clinic-records/ inode=918409 dev=fc:00 mode=dir,777 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(07/25/2026 16:04:47.472:564) : cwd=/home/kiraadmin 
+type=SYSCALL msg=audit(07/25/2026 16:04:47.472:564) : arch=aarch64 syscall=openat success=yes exit=3 a0=AT_FDCWD a1=0xb91ea5073638 a2=O_WRONLY|O_CREAT|O_APPEND a3=0x1b6 items=2 ppid=94398 pid=94399 auid=kiraadmin uid=clinictemp gid=clinictemp euid=clinictemp suid=clinictemp fsuid=clinictemp egid=clinictemp sgid=clinictemp fsgid=clinictemp tty=pts1 ses=4 comm=sh exe=/usr/bin/dash subj=unconfined key=ephi_access 
+----
+type=PROCTITLE msg=audit(07/25/2026 16:05:02.490:574) : proctitle=tail /srv/clinic-records/mock-patient-001.txt 
+type=PATH msg=audit(07/25/2026 16:05:02.490:574) : item=0 name=/srv/clinic-records/mock-patient-001.txt inode=918410 dev=fc:00 mode=file,777 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(07/25/2026 16:05:02.490:574) : cwd=/home/kiraadmin 
+type=SYSCALL msg=audit(07/25/2026 16:05:02.490:574) : arch=aarch64 syscall=openat success=yes exit=3 a0=AT_FDCWD a1=0xffffe2c2462e a2=O_RDONLY a3=0x0 items=1 ppid=16746 pid=94403 auid=kiraadmin uid=kiraadmin gid=kiraadmin euid=kiraadmin suid=kiraadmin fsuid=kiraadmin egid=kiraadmin sgid=kiraadmin fsgid=kiraadmin tty=pts0 ses=4 comm=tail exe=/usr/bin/tail subj=unconfined key=ephi_access 

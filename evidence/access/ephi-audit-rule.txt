@@ -1,0 +1,1 @@
+-w /srv/clinic-records -p rwxa -k ephi_access

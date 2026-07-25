@@ -1,0 +1,5 @@
+maxsessions 2
+clientalivecountmax 2
+x11forwarding no
+allowtcpforwarding no
+allowagentforwarding no

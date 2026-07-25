@@ -1,0 +1,7 @@
+=== Automatic Update Configuration ===
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Unattended-Upgrade "1";
+
+=== Service Status ===
+enabled
+active

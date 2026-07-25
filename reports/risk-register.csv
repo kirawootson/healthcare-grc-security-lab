@@ -1,0 +1,6 @@
+Risk ID,Risk Description,Asset,Threat,Likelihood,Impact,Inherent Score,Inherent Rating,Treatment,Implemented Controls,Residual Score,Residual Rating,Owner,Status
+R-001,Unauthorized access to simulated ePHI,Clinic records,Compromised account,3,5,15,High,Mitigate,Least privilege plus SSH keys plus audit logging,5,Moderate,System Administrator,Monitoring
+R-002,Malware compromises simulated ePHI,Clinic server,Malicious software,3,5,15,High,Mitigate,ClamAV plus AIDE plus automatic updates,5,Moderate,System Administrator,Monitoring
+R-003,Repeated SSH attacks compromise the server,SSH service,Brute-force attack,3,4,12,High,Mitigate,Key authentication plus Fail2ban plus firewall,4,Low,System Administrator,Monitoring
+R-004,Unpatched vulnerabilities are exploited,Operating system,Known vulnerability,3,4,12,High,Mitigate,Automatic security updates,4,Low,System Administrator,Monitoring
+R-005,Unauthorized system-file changes go undetected,System configuration,Malicious or accidental change,3,4,12,High,Mitigate,AIDE plus audit logging,4,Low,System Administrator,Monitoring

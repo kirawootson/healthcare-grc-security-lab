@@ -1,0 +1,13 @@
+=== AIDE Baseline Database ===
+total 50M
+-rw------- 1 root  root  25M Jul 25 16:48 aide.db
+-rw------- 1 _aide _aide 25M Jul 25 16:48 aide.db.new
+
+=== Daily AIDE Timer ===
+enabled
+active
+NEXT                        LEFT LAST PASSED UNIT                 ACTIVATES
+Sun 2026-07-26 03:49:54 UTC  11h -         - dailyaidecheck.timer dailyaidecheck.service
+
+1 timers listed.
+Pass --all to see loaded but inactive timers, too.
